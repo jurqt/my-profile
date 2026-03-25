@@ -1,0 +1,99 @@
+body{
+	background-color: rgb(230,230,230);
+	color: rgb(250, 172, 191);
+	text-align: center;
+} 
+
+h1, h2, h3	{
+	color: rgb(254, 129, 212);
+	font-family: Helvetica;
+	font-size: 22px;
+	font-weight: bold;
+	text-align: center;
+} 
+
+a {
+	text-decoration: none;
+	color: rgb(251, 195, 193);
+} 
+
+.div-passion{
+	max-width: 700px;
+	margin: 40px auto;
+	padding: 16px;
+	background: white;
+	border-radius: 4px;
+	box-shadow: 0 10px 30px rgba(0,0,0,.3);
+} 
+
+.div-title{
+	background: lightpink;
+	max-width: 700px;
+	padding: 24px;
+	margin: 40px auto;
+	background: white;
+	border-radius: 4px;
+	box-shadow: 0 10px 30px rgba(0,0,0,.3);
+} 
+
+.div-total{
+	max-width: 700px
+	margin: 40px auto;
+} 
+
+@media (max-width: 960px) {
+	.div-total {
+		width: 700px;
+	} 
+} 
+@media (max-width: 720px) {
+	.div-total {
+		width: 500px;
+	}
+}
+@media (max-width: 540px) {
+	.div-total {
+		width: 300px;
+	}
+}
+
+
+
+a:hover{
+	color: rgb(255, 234, 187);
+} 
+
+.img-circle {
+	border-radius: 50%;
+} 
+
+.btn-pink { 
+	background-color: hotpink;
+	color: white;
+	padding:11px 15px;
+	border-radius: 4px;
+} 
+
+
+.btn-pink: hover {
+	background-color: #F26076;
+	color: white;
+}
+
+.list-inline li {
+	display: inline;
+	padding: 10px;
+}
+
+#introduction p {
+	margin-bottom: 25px;
+}
+
+
+
+
+
+
+
+
+
